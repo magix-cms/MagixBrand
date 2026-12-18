@@ -1,0 +1,18 @@
+{
+  "name": "MagixBrand",
+  "version": "1.0.0",
+  "description": "Gestion des marques et association aux produits",
+  "author": "Magix CMS",
+  "type": "hybrid",
+  "has_config": true,
+  "core_targets": {
+    "home": 0,
+    "pages": 0,
+    "news": 0,
+    "catalog": 0,
+    "category": 0,
+    "product": 1,
+    "about": 0
+  },
+  "default_hooks": []
+}
